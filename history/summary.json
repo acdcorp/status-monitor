@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 310,
-    "timeDay": 165,
-    "timeWeek": 252,
-    "timeMonth": 254,
+    "time": 309,
+    "timeDay": 194,
+    "timeWeek": 248,
+    "timeMonth": 257,
     "timeYear": 297,
     "dailyMinutesDown": {
       "2026-04-26": 18
@@ -30,10 +30,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 578,
-    "timeDay": 1061,
+    "time": 576,
+    "timeDay": 254,
     "timeWeek": 648,
-    "timeMonth": 613,
+    "timeMonth": 588,
     "timeYear": 638,
     "dailyMinutesDown": {
       "2026-05-21": 65
@@ -45,18 +45,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/autolink.acdcorp.com.ico",
     "slug": "auto-link-api",
     "status": "down",
-    "uptime": "68.77%",
+    "uptime": "68.73%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 181,
-    "timeDay": 238,
-    "timeWeek": 175,
-    "timeMonth": 162,
+    "timeDay": 35,
+    "timeWeek": 177,
+    "timeMonth": 157,
     "timeYear": 160,
     "dailyMinutesDown": {
-      "2026-12-25": 16,
+      "2026-12-26": 17,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -419,8 +420,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -435,9 +435,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 545,
-    "timeDay": 1138,
-    "timeWeek": 777,
-    "timeMonth": 719,
+    "timeDay": 235,
+    "timeWeek": 762,
+    "timeMonth": 693,
     "timeYear": 554,
     "dailyMinutesDown": {
       "2026-03-04": 38,
